@@ -1,0 +1,6 @@
+.venv/
+ledger/
+reports/
+plans/
+__pycache__/
+.DS_Store
